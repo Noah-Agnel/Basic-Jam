@@ -75,6 +75,18 @@ Send that link to your friends. Tip: on iPhone, Safari → Share → **Add to Ho
 - Some videos (often official music videos) refuse to play on other sites. The app skips them; add another upload of the same song.
 - Green dot top-right = connected. Red = reconnecting.
 
+## Your own audio files (no ads, works with the screen locked)
+
+One-time setup: in Supabase → SQL Editor, paste the content of `supabase-storage.sql` and **Run**.
+
+- Tap **📁 Importer des fichiers audio** and pick one or more files (MP3, M4A, AAC, WAV…; max 25 MB each). On iPhone they come from the Files app.
+- Each file is added to the queue and saved in **Mes fichiers**, a library everyone shares. Tap **+** to queue it again later, or 🗑 to delete it for everyone.
+- YouTube links and files can be mixed in the same queue.
+- **Files keep playing with the screen locked**, and the lock screen shows the song with next/previous/±10 s controls (these act for everyone).
+- Play/pause from the lock screen or from your AirPods (or taking them out) only pauses **your** phone, so you don't blast music through the speaker or stop everyone. Tap the green banner to rejoin the group.
+- Phones cache each file after the first play, so replays use almost no data.
+- Free Supabase plan: 1 GB of storage (~200 songs) and a monthly bandwidth allowance; check **Usage** in the Supabase dashboard if you use it a lot.
+
 ## How the sync works
 
 The room is one row in Supabase: queue, current song, playing/paused, and "position X at server time T".

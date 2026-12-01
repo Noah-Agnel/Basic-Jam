@@ -29,6 +29,10 @@
       <div class="player-wrap">
         <div id="player"></div>
         <div id="player-empty">Ajoute une musique pour commencer</div>
+        <div id="file-art" class="file-art">
+          <div class="file-art-icon">🎵</div>
+          <div id="file-art-title" class="file-art-title"></div>
+        </div>
       </div>
 
       <div class="now-info">
@@ -65,11 +69,21 @@
         <button type="submit">Ajouter</button>
       </form>
       <ul id="results" class="list"></ul>
+      <button id="upload-btn" class="upload-btn" type="button">📁 Importer des fichiers audio (MP3, M4A…)</button>
+      <input id="file-input" type="file" accept="audio/*,.mp3,.m4a,.aac,.wav,.ogg,.flac" multiple hidden>
     </section>
 
     <section class="block">
       <h2>File d'attente <span class="muted">(en boucle)</span></h2>
       <ul id="queue" class="list"></ul>
+    </section>
+
+    <section class="block">
+      <h2 class="row-head">
+        <span>Mes fichiers <span id="library-count" class="muted"></span></span>
+        <button id="library-refresh" class="chip" type="button" aria-label="Actualiser">↻</button>
+      </h2>
+      <ul id="library" class="list"></ul>
     </section>
   </main>
 

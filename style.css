@@ -169,6 +169,20 @@ main { max-width: 560px; margin: 0 auto; padding: 0 16px 40px; }
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+/* Audio files: show a card instead of the (idle) YouTube player */
+.file-art {
+  position: absolute; inset: 0; display: none;
+  flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  background: linear-gradient(135deg, #1f2a22, #121212); padding: 16px; text-align: center;
+}
+.file-art-icon { font-size: 44px; }
+.file-art-title { font-size: 15px; font-weight: 600; color: var(--text); max-width: 90%; }
+body.file-mode .file-art { display: flex; }
+body.file-mode #player { visibility: hidden; }
+
+.upload-btn { width: 100%; margin-top: 10px; padding: 12px; background: var(--surface); color: var(--text); }
+.row-head { display: flex; align-items: center; justify-content: space-between; }
+
 /* Audio mode: small player (YouTube requires at least 200x200), darker screen */
 body.audio-mode { --surface: #121214; --surface-2: #1a1a1d; background: #000; }
 body.audio-mode .top { background: rgba(0, 0, 0, 0.92); }
