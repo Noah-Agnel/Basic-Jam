@@ -11,7 +11,7 @@
   'use strict';
 
   const CFG = window.JAM_CONFIG || {};
-  const DRIFT_TOLERANCE = 0.6;   // seconds before we re-seek to stay in sync
+  const DRIFT_TOLERANCE = 0.2;   // seconds before we re-seek to stay in sync
   const SEEK_GRACE_MS = 2000;    // ignore drift right after a seek / load
   const EMPTY_STATE = { queue: [], currentIndex: -1, playing: false, position: 0, refTime: 0 };
 
